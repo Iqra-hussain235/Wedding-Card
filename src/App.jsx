@@ -96,7 +96,8 @@ function App() {
                 <p className="footer-names">Er. Anas Pasha &amp; Adv. Alisha Faiz</p>
                 <p className="footer-venue">Goel Farms, Moradabad • 3 December 2026</p>
                 <p className="footer-contact">RSVP &amp; Inquiries: +91 7830599988</p>
-                <p className="footer-crafted">Crafted with Love &amp; Duas</p>
+                <p className="footer-crafted">Made by Shafquat Hussain daughter &amp;
+                  if u wnt to collaborate, reach out at iqrah7085@gmail.com</p>
               </footer>
             </>
           )}
